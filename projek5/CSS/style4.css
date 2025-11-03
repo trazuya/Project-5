@@ -1,0 +1,135 @@
+body {
+    font-family: 'segoe ui', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #b8c8ec;
+}
+
+.header {
+    background-color: #237dad;
+    color: white;
+    padding: 8px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    background-color: #125d8a;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    top: 0%;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    margin: 5px;
+    background-color: #1f78b4;
+    border-radius: 5px ;
+    transition: background-color 0.3s, color 0.3s;
+}
+nav a:hover {
+    background-color: #0b4f70;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    padding-top: 30px;
+    margin-bottom: -25px;
+}
+
+.slidebar {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    height: fit-content;
+}
+
+.content {
+    flex: 3;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.catalog-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px ;
+}
+
+.product-card {
+    width: 250px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    scroll-snap-type: start;
+}
+
+.product-card img {
+    width: 70%;
+    border-radius: 15px 15px 0 0;
+}
+
+.product-card h3 {
+    margin: 10px 0 5px;
+    color: #333;
+}
+
+.product-card .price {
+    color: #008CBA;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.product-card button {
+    background-color: #008CBA;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.product-card button:hover {
+    background-color: #005f73;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+section {
+    scroll-margin-top: 120px;
+}
+
+footer {
+    background-color: #237dad;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    nav {
+        position: static
+    }
+}
